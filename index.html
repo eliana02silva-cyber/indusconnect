@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IndusConnect - Comunicação Industrial Acessível</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🏭 IndusConnect</div>
+        <div class="accessibility-controls">
+            <button id="toggle-contrast" aria-label="Alternar Alto Contraste">🌓 Alto Contraste</button>
+            <button id="tts-welcome" class="btn-audio">🔊 Ouvir Página</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="announcement-form">
+            <h2>📢 Novo Comunicado Industrial</h2>
+            <form id="post-form">
+                <div class="form-group">
+                    <label for="title">Título do Aviso:</label>
+                    <input type="text" id="title" placeholder="Ex: Uso Obrigatório de EPIs na Área C" required>
+                </div>
+                <div class="form-group">
+                    <label for="content">Conteúdo:</label>
+                    <textarea id="content" rows="4" placeholder="Digite os detalhes do comunicado de forma clara..." required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="category">Categoria:</label>
+                    <select id="category">
+                        <option value="⚠️ Segurança">⚠️ Segurança</option>
+                        <option value="🌱 Sustentabilidade">🌱 Sustentabilidade</option>
+                        <option value="ℹ️ Geral">ℹ️ Geral</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-submit">Publicar no Mural Digital</button>
+            </form>
+        </section>
+
+        <section class="feed-section">
+            <h2>📋 Mural Digital (Zero Papel)</h2>
+            <div id="announcements-feed">
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>IndusConnect &copy; 2026 - Tecnologia para uma Indústria Inclusiva e Sustentável.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
